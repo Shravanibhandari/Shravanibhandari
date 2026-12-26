@@ -9,7 +9,7 @@ I build LLM agents that work with databases, files and documents.
 - [RAG Memory Agent](https://github.com/Shravanibhandari/rag-memory-agent): chat with documents, with long-term memory
 
 ## Skills
-Python · SQL · LangGraph · LangChain · FastAPI · Pandas · Docker · Git .Streamlit
+Python · SQL · LangGraph · LangChain · FastAPI · Pandas · Docker · Git ·  Streamlit
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/shravani-bhandari-3ab19b277) · bhandarishravani4@gmail.com
